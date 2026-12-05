@@ -9,7 +9,7 @@
 无第三方依赖，Python 3.8 及以上可直接运行。
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/hu-377/shell-shadow-audit.git
 cd shell-shadow-audit
 python -m unittest discover -s tests
 ```
